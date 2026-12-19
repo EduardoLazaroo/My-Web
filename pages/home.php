@@ -16,7 +16,7 @@
     <section class="descricao-autor">
         <div class="center">
         <div class="w50 left">
-        <h2>Eduardo Lazaro<h2>
+        <h2>Eduardo Lázaro</h2>
         <p> O nosso setor é voltado para operação de E-commerce, consultoria e gestão das operações focando 
         sempre para realizar um web site de forma fácil e efetiva.</p>
         <p>Todas as vezes que visitamos um cliente, ouvimos o que ele tem a dizer. Nossos clientes percorreram 
